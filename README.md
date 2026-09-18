@@ -1,4 +1,5 @@
 # Visuals
+- [Shruberry](https://shrubbery-7b6dd8.gitlab.io/) 2026
 - [Twig](https://generative-twig.netlify.app/) 2026
 - [Monoliths](https://monoliths.netlify.app/) 2026
 - [Island Map](./map_01/) 2025
